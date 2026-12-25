@@ -21,6 +21,7 @@ I'm looking for opportunities to gain industry experience and work with others o
 |---|---|---|
 | **[ApexLab](https://github.com/Humna05/ApexLab)**<br>[Try it live](https://humna05.github.io/ApexLab/) | Finds the fastest line around 25 circuits, compares it with real F1 qualifying laps, and has a ghost race and a 3D garage | Python, JavaScript, WebGL |
 | **[Bijli Guard](https://github.com/Humna05/bijli-guard)**<br>[Try it live](https://humna05.github.io/bijli-guard/) | Estimates which day your electricity use will cross Pakistan's next price limit, in Urdu and English, and works offline | React, Vite, JavaScript |
+| **[Phool Patti](https://github.com/Humna05/phool-patti)**<br>[Play it](https://humna05.github.io/phool-patti/) | A puzzle game inspired by Pakistani truck art: swap and flip painted tiles until both sides mirror each other, on three trucks from easy to hard | JavaScript, SVG, CSS |
 | **[Product Explorer](https://github.com/Humna05/product-explorer)**<br>[Try it live](https://product-explorer-mu-six.vercel.app) | A small online shop with search, category filters and a cart that remembers its contents | React, Vite, CSS |
 | **[To-Do List](https://github.com/Humna05/To-Do-List-DSA)** | A console task list built on a linked list, made for my data structures course | C++ |
 
