@@ -1,25 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 194" role="img" aria-label="Contributions, last year: 20, Commits, last year: 14, Public repositories: 6">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 194" role="img" aria-label="Contributions, last year: 27, Commits, last year: 20, Public repositories: 7">
 <style>text{font-family:'Segoe UI',system-ui,sans-serif}.n{font-size:38px;font-weight:700;fill:#ffd21f}.l{font-size:15px;fill:#d6cacc}.k{font-size:14px;fill:#f7f2f2}</style>
 <rect x=".5" y=".5" width="839" height="193" rx="12" fill="#161012" stroke="#5c0d1a"/>
-<text x="32" y="66" class="n">20</text>
+<text x="32" y="66" class="n">27</text>
 <text x="32" y="92" class="l">Contributions, last year</text>
-<text x="292" y="66" class="n">14</text>
+<text x="292" y="66" class="n">20</text>
 <text x="292" y="92" class="l">Commits, last year</text>
-<text x="552" y="66" class="n">6</text>
+<text x="552" y="66" class="n">7</text>
 <text x="552" y="92" class="l">Public repositories</text>
-<rect x="32.0" y="126" width="333.1" height="10" fill="#3572A5"/>
-<circle cx="37" cy="163" r="5" fill="#3572A5"/>
-<text x="49" y="168" class="k">Python 43%</text>
-<rect x="367.1" y="126" width="215.4" height="10" fill="#f1e05a"/>
+<rect x="32.0" y="126" width="332.6" height="10" fill="#e34c26"/>
+<circle cx="37" cy="163" r="5" fill="#e34c26"/>
+<text x="49" y="168" class="k">HTML 43%</text>
+<rect x="366.6" y="126" width="188.2" height="10" fill="#f1e05a"/>
 <circle cx="193" cy="163" r="5" fill="#f1e05a"/>
-<text x="205" y="168" class="k">JavaScript 28%</text>
-<rect x="584.5" y="126" width="124.6" height="10" fill="#e34c26"/>
-<circle cx="349" cy="163" r="5" fill="#e34c26"/>
-<text x="361" y="168" class="k">HTML 16%</text>
-<rect x="711.1" y="126" width="48.5" height="10" fill="#f34b7d"/>
-<circle cx="505" cy="163" r="5" fill="#f34b7d"/>
-<text x="517" y="168" class="k">C++ 7%</text>
-<rect x="761.5" y="126" width="44.5" height="10" fill="#663399"/>
-<circle cx="661" cy="163" r="5" fill="#663399"/>
-<text x="673" y="168" class="k">CSS 6%</text>
+<text x="205" y="168" class="k">JavaScript 25%</text>
+<rect x="556.8" y="126" width="183.9" height="10" fill="#3572A5"/>
+<circle cx="349" cy="163" r="5" fill="#3572A5"/>
+<text x="361" y="168" class="k">Python 24%</text>
+<rect x="742.7" y="126" width="35.3" height="10" fill="#663399"/>
+<circle cx="505" cy="163" r="5" fill="#663399"/>
+<text x="517" y="168" class="k">CSS 5%</text>
+<rect x="780.0" y="126" width="26.0" height="10" fill="#f34b7d"/>
+<circle cx="661" cy="163" r="5" fill="#f34b7d"/>
+<text x="673" y="168" class="k">C++ 4%</text>
 </svg>
